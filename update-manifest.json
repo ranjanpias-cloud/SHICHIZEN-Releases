@@ -1,0 +1,16 @@
+{
+  "manifestVersion": 1,
+  "appId": "com.shichizen.finance",
+  "version": "1.0.3",
+  "versionCode": 103,
+  "channel": "stable",
+  "releaseDate": "2026-12-01",
+  "minimumSupportedVersion": "1.0.2",
+  "updateAvailable": true,
+  "mandatory": false,
+  "releaseNotes": [
+    "Controlled update test release; no user-facing feature changes."
+  ],
+  "apkUrl": "https://github.com/ranjanpias-cloud/SHICHIZEN-Releases/releases/download/v1.0.3/SHICHIZEN-v1.0.3.apk",
+  "sha256": "755BD0D69384698A0DA7D11A9CCAF163DCF6C8A0DD0C8558FCFF1D97247085BA"
+}
